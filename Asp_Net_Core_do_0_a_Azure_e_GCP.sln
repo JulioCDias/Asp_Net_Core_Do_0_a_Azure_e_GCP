@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "RestWithAspNet10", "RestWithAspNet10", "{CEBD1925-54E4-940F-3A5E-16555617FD37}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RestApi", "RestWithAspNet10\RestApi\RestApi.csproj", "{719F79E1-AD34-C20A-81D6-040AFFB983B8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{719F79E1-AD34-C20A-81D6-040AFFB983B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{719F79E1-AD34-C20A-81D6-040AFFB983B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{719F79E1-AD34-C20A-81D6-040AFFB983B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{719F79E1-AD34-C20A-81D6-040AFFB983B8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{719F79E1-AD34-C20A-81D6-040AFFB983B8} = {CEBD1925-54E4-940F-3A5E-16555617FD37}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CF257162-D2FC-4874-8DD8-A3C9B04D799A}
+	EndGlobalSection
+EndGlobal
